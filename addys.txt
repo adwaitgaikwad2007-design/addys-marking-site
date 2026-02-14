@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Addys Marking | Marketing Agency</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin:0;
+      font-family: Arial, sans-serif;
+      background:#f4f4f4;
+    }
+    header {
+      background:#111;
+      color:white;
+      text-align:center;
+      padding:60px 20px;
+    }
+    h1 {
+      margin:0;
+      font-size:40px;
+    }
+    section {
+      padding:50px 20px;
+      text-align:center;
+    }
+    .services {
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:20px;
+    }
+    .card {
+      background:white;
+      padding:20px;
+      width:250px;
+      border-radius:10px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    }
+    .btn {
+      background:#ff6b00;
+      color:white;
+      padding:12px 25px;
+      border:none;
+      border-radius:5px;
+      cursor:pointer;
+    }
+    footer {
+      background:#111;
+      color:white;
+      text-align:center;
+      padding:20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Addys Marking</h1>
+  <p>We Help Brands Grow & Dominate</p>
+  <br>
+  <button class="btn">Contact Us</button>
+</header>
+
+<section>
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Social Media Marketing</h3>
+      <p>Instagram growth, content strategy & engagement.</p>
+    </div>
+    <div class="card">
+      <h3>Event Promotion</h3>
+      <p>College & brand event marketing solutions.</p>
+    </div>
+    <div class="card">
+      <h3>Branding</h3>
+      <p>Logo, posters, creatives & brand identity.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Why Choose Us?</h2>
+  <p>Creative ideas. Smart execution. Real results.</p>
+</section>
+
+<footer>
+  <p>© 2026 Addys Marking | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
